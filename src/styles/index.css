@@ -1,11 +1,63 @@
-/* 
+.app {
+  background-color: rgb(28, 163, 11);  
+  color: white;
+  padding: 20px;
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;  
+  justify-content: center;
+  height: 100vh; 
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+.counter {
+  display: flex;       /* Alinea los dígitos en línea horizontal */
+  justify-content: center; 
+  align-items: center;
+  gap: 8px;            /* Espacio entre dígitos */
+  font-size: 3rem;
+}
 
-*/
+.digit {
+  background-color: #222;  /* Fondo oscuro para cada dígito */
+  border-radius: 5px;
+  width: 50px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: inset 0 0 10px #555;
+}
+
+.icon {
+  font-size: 3rem;
+  margin-right: 10px;
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;  /* Centrar los botones horizontalmente */
+  gap: 15px;            
+}
+
+.buttons button {
+  background-color: #98b5d3;  /* Azul vibrante */
+  border: none;
+  border-radius: 8px;
+  color: rgb(27, 25, 25);
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.buttons button:hover {
+  background-color: #466cad;  /* Azul más oscuro al pasar el mouse */
+}
+
+.buttons button:active {
+  transform: scale(0.95);
+}
