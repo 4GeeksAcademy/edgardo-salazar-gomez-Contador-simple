@@ -10,8 +10,7 @@ import "../../styles/index.css";
 const Home = () => {
 	return (
 		<>
-        <h1 className="text-center mt-5">Contador simple!</h1>
-		 <SecondsCounter/>
+		<SecondsCounter/>
 		<div className="text-center">
 			
 			
